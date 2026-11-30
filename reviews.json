@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30 12:03",
+  "updatedAt": "2026-11-30 18:04",
   "branches": {
     "구월 로데오점": {
-      "naver": 2526,
+      "naver": 2527,
       "kakao": 28,
-      "daangn": 94,
+      "daangn": 95,
       "tmap": null
     },
     "구월 길병원점": {
       "naver": 1325,
       "kakao": 21,
-      "daangn": 8,
+      "daangn": 9,
       "tmap": null
     },
     "부천 상동점": {
-      "naver": 1397,
+      "naver": 1400,
       "kakao": 17,
       "daangn": 17,
       "tmap": null
@@ -7675,19 +7675,19 @@
     },
     "2026-11-30": {
       "구월 로데오점": {
-        "naver": 2526,
+        "naver": 2527,
         "kakao": 28,
-        "daangn": 94,
+        "daangn": 95,
         "tmap": null
       },
       "구월 길병원점": {
         "naver": 1325,
         "kakao": 21,
-        "daangn": 8,
+        "daangn": 9,
         "tmap": null
       },
       "부천 상동점": {
-        "naver": 1397,
+        "naver": 1400,
         "kakao": 17,
         "daangn": 17,
         "tmap": null
