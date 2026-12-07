@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07 12:03",
+  "updatedAt": "2026-12-07 18:04",
   "branches": {
     "구월 로데오점": {
-      "naver": 2534,
+      "naver": 2535,
       "kakao": 28,
       "daangn": 101,
       "tmap": null
@@ -32,7 +32,7 @@
       "tmap": null
     },
     "인천 계산점": {
-      "naver": 926,
+      "naver": 925,
       "kakao": 5,
       "daangn": 23,
       "tmap": null
@@ -44,7 +44,7 @@
       "tmap": null
     },
     "인천 논현점": {
-      "naver": 1078,
+      "naver": 1079,
       "kakao": 30,
       "daangn": 15,
       "tmap": null
@@ -8067,7 +8067,7 @@
     },
     "2026-12-07": {
       "구월 로데오점": {
-        "naver": 2534,
+        "naver": 2535,
         "kakao": 28,
         "daangn": 101,
         "tmap": null
@@ -8097,7 +8097,7 @@
         "tmap": null
       },
       "인천 계산점": {
-        "naver": 926,
+        "naver": 925,
         "kakao": 5,
         "daangn": 23,
         "tmap": null
@@ -8109,7 +8109,7 @@
         "tmap": null
       },
       "인천 논현점": {
-        "naver": 1078,
+        "naver": 1079,
         "kakao": 30,
         "daangn": 15,
         "tmap": null
