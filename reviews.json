@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 21:03",
+  "updatedAt": "2026-12-08 22:57",
   "branches": {
     "구월 로데오점": {
       "naver": 2536,
@@ -50,7 +50,7 @@
       "tmap": null
     },
     "인천 연수점": {
-      "naver": 1220,
+      "naver": 1221,
       "kakao": 72,
       "daangn": 6,
       "tmap": null
@@ -8171,7 +8171,7 @@
         "tmap": null
       },
       "인천 연수점": {
-        "naver": 1220,
+        "naver": 1221,
         "kakao": 72,
         "daangn": 6,
         "tmap": null
