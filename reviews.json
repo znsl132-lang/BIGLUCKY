@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 00:45",
+  "updatedAt": "2026-12-13 02:43",
   "branches": {
     "구월 로데오점": {
       "naver": 2535,
@@ -38,7 +38,7 @@
       "tmap": null
     },
     "인천 공항점": {
-      "naver": 134,
+      "naver": 135,
       "kakao": 6,
       "daangn": 0,
       "tmap": null
@@ -50,7 +50,7 @@
       "tmap": null
     },
     "인천 연수점": {
-      "naver": 1226,
+      "naver": 1224,
       "kakao": 72,
       "daangn": 6,
       "tmap": null
@@ -8439,7 +8439,7 @@
         "tmap": null
       },
       "인천 공항점": {
-        "naver": 134,
+        "naver": 135,
         "kakao": 6,
         "daangn": 0,
         "tmap": null
@@ -8451,7 +8451,7 @@
         "tmap": null
       },
       "인천 연수점": {
-        "naver": 1226,
+        "naver": 1224,
         "kakao": 72,
         "daangn": 6,
         "tmap": null
