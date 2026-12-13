@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13 12:03",
+  "updatedAt": "2026-12-13 18:04",
   "branches": {
     "구월 로데오점": {
-      "naver": 2534,
+      "naver": 2535,
       "kakao": 28,
       "daangn": 103,
       "tmap": null
@@ -20,13 +20,13 @@
       "tmap": null
     },
     "부천 신중동점": {
-      "naver": 1185,
+      "naver": 1187,
       "kakao": 9,
       "daangn": 1,
       "tmap": null
     },
     "인천 검단점": {
-      "naver": 113,
+      "naver": 114,
       "kakao": 1,
       "daangn": 4,
       "tmap": null
@@ -50,7 +50,7 @@
       "tmap": null
     },
     "인천 연수점": {
-      "naver": 1224,
+      "naver": 1225,
       "kakao": 72,
       "daangn": 6,
       "tmap": null
@@ -8403,7 +8403,7 @@
     },
     "2026-12-13": {
       "구월 로데오점": {
-        "naver": 2534,
+        "naver": 2535,
         "kakao": 28,
         "daangn": 103,
         "tmap": null
@@ -8421,13 +8421,13 @@
         "tmap": null
       },
       "부천 신중동점": {
-        "naver": 1185,
+        "naver": 1187,
         "kakao": 9,
         "daangn": 1,
         "tmap": null
       },
       "인천 검단점": {
-        "naver": 113,
+        "naver": 114,
         "kakao": 1,
         "daangn": 4,
         "tmap": null
@@ -8451,7 +8451,7 @@
         "tmap": null
       },
       "인천 연수점": {
-        "naver": 1224,
+        "naver": 1225,
         "kakao": 72,
         "daangn": 6,
         "tmap": null
