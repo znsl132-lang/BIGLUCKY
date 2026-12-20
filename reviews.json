@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 15:45",
+  "updatedAt": "2026-12-20 18:00",
   "branches": {
     "구월 로데오점": {
       "naver": 2535,
@@ -14,13 +14,13 @@
       "tmap": null
     },
     "부천 상동점": {
-      "naver": 1399,
+      "naver": 1400,
       "kakao": 18,
       "daangn": 19,
       "tmap": null
     },
     "부천 신중동점": {
-      "naver": 1188,
+      "naver": 1186,
       "kakao": 9,
       "daangn": 1,
       "tmap": null
@@ -8807,13 +8807,13 @@
         "tmap": null
       },
       "부천 상동점": {
-        "naver": 1399,
+        "naver": 1400,
         "kakao": 18,
         "daangn": 19,
         "tmap": null
       },
       "부천 신중동점": {
-        "naver": 1188,
+        "naver": 1186,
         "kakao": 9,
         "daangn": 1,
         "tmap": null
