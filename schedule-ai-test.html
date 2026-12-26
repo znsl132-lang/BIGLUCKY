@@ -4588,7 +4588,8 @@ wvChkInit();
   C.cnt = function(Cx, cells, stn, d){ var n = 0; Cx.acts.forEach(function(q){ var v = cells[q.name][d]; if(isW(v) && v !== '순환' && base(v) === stn) n++; }); return n; };
   C.runAt = function(Cx, cells, nm, d){ var a = cells[nm], L = 1, k; for(k = d - 1; k >= 0 && isW(a[k]); k--) L++; if(k < 0) L += Cx.tail[nm] || 0; for(k = d + 1; k < Cx.nD && isW(a[k]); k++) L++; return L; };
   C.offRun = function(Cx, cells, nm, d){ var a = cells[nm], L = 1, k; for(k = d - 1; k >= 0 && !isW(a[k]); k--) L++; for(k = d + 1; k < Cx.nD && !isW(a[k]); k++) L++; return L; };
-  C.allowed = function(q, stn){ if((q.ban || []).indexOf(stn) >= 0) return false; if(q.home === '순환') return true; return q.home === stn || (q.pref || []).indexOf(stn) >= 0; };
+  C.allowed = function(q, stn){ if(q.home === stn) return true;   // 소속 매장은 설정 실수로 ✕가 붙어 있어도 근무 가능(2026-12-26: 안태민 계산 ✕ 발견)
+    if((q.ban || []).indexOf(stn) >= 0) return false; if(q.home === '순환') return true; return q.home === stn || (q.pref || []).indexOf(stn) >= 0; };
   C.relabel = function(Cx, cells, stn, d){
     var ws = Cx.acts.filter(function(q){ var v = cells[q.name][d]; return isW(v) && v !== '순환' && base(v) === stn; });
     if(C.need(Cx, stn, d) < 2 || ws.length < 2){ ws.forEach(function(q){ cells[q.name][d] = stn; }); return; }
@@ -5750,7 +5751,7 @@ WV.module(90, 'ai6', function(){
    GitHub Pages는 페이지를 브라우저에 최대 10분 저장해 두므로, 배포 직후 열면 옛 화면이 뜰 수 있다.
    열 때·탭으로 돌아올 때·10분마다 서버의 빌드 번호와 비교 → 다르면 열자마자(아직 아무것도 안 만졌으면) 자동 새로고침, 작업 중이면 아래 알림 */
 (function(){
-  var B = 'T20261226-123750';/*WVBUILD*/
+  var B = 'T20261226-124524';/*WVBUILD*/
   window.WV_BUILD = B; if(B === 'DEV') return;
   var t0 = Date.now(), touched = false, shown = false;
   ['keydown', 'input', 'pointerdown'].forEach(function(ev){ document.addEventListener(ev, function(){ touched = true; }, { capture: true, once: true }); });
@@ -6421,8 +6422,9 @@ WV.module(186, 'coverCheck', function(){
     var card = host.closest('.card') || host.parentNode, box = document.getElementById('wvCover');
     if(!box){ box = document.createElement('div'); box.id = 'wvCover'; card.appendChild(box); }
     var L = calc(), bad = L.filter(function(x){ return x.lv === 'bad'; }).length, warn = L.filter(function(x){ return x.lv === 'warn'; }).length;
+    var odd = S.emps.filter(function(e){ return e.home && e.home !== '순환' && (e.ban || []).indexOf(e.home) >= 0; }).map(function(e){ return e.name + '(' + e.home + ')'; });
     L.sort(function(a, b){ var o = { bad: 0, warn: 1, ok: 2 }; return o[a.lv] - o[b.lv]; });
-    box.innerHTML = '<h4>매장별 근무 가능 인원' + (bad ? ' · <span style="color:#a8243c">위험 ' + bad + '곳</span>' : '') + (warn ? ' · <span style="color:#9a4f0f">빠듯 ' + warn + '곳</span>' : '') + '</h4><div class="sub">소속 + ★우선 매장 기준(✕ 근무 불가 제외). 공백과 긴 연속근무는 대부분 빨간 매장에서 생겨요 — 아래 직원 목록에서 ★를 늘려 주세요.</div><div class="g">' +
+    box.innerHTML = '<h4>매장별 근무 가능 인원' + (bad ? ' · <span style="color:#a8243c">위험 ' + bad + '곳</span>' : '') + (warn ? ' · <span style="color:#9a4f0f">빠듯 ' + warn + '곳</span>' : '') + '</h4>' + (odd.length ? '<div class="tip" style="color:#a8243c;font-weight:800;margin-bottom:6px">설정 확인: ' + WV.esc(odd.join(', ')) + ' — 소속 매장에 ✕(근무 불가)가 붙어 있어요. 아래 직원 목록에서 ✕를 풀어 주세요(생성기는 소속 매장은 근무 가능으로 봐요)</div>' : '') + '<div class="sub">소속 + ★우선 매장 기준(✕ 근무 불가 제외). 공백과 긴 연속근무는 대부분 빨간 매장에서 생겨요 — 아래 직원 목록에서 ★를 늘려 주세요.</div><div class="g">' +
       L.map(function(x){ return '<div class="it ' + x.lv + '"><b>' + WV.esc(x.s) + '</b> <small>하루 ' + x.need + '명</small><span class="n">' + x.n + '명</span><div class="who">' + WV.esc(x.who.join(' · ') || '없음') + '</div>' + (x.tip ? '<div class="tip">' + WV.esc(x.tip) + '</div>' : '') + '</div>'; }).join('') + '</div>';
   }
   window.wvCoverCalc = calc;
