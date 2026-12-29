@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29 21:08",
+  "updatedAt": "2026-12-30 04:36",
   "branches": {
     "구월 로데오점": {
-      "naver": 2544,
+      "naver": 2545,
       "kakao": 28,
       "daangn": 110,
       "tmap": null
@@ -50,7 +50,7 @@
       "tmap": null
     },
     "인천 연수점": {
-      "naver": 1230,
+      "naver": 1231,
       "kakao": 72,
       "daangn": 8,
       "tmap": null
@@ -9352,17 +9352,63 @@
         "daangn": 8,
         "tmap": null
       }
+    },
+    "2026-12-30": {
+      "구월 로데오점": {
+        "naver": 2545,
+        "kakao": 28,
+        "daangn": 110,
+        "tmap": null
+      },
+      "구월 길병원점": {
+        "naver": 1332,
+        "kakao": 21,
+        "daangn": 10,
+        "tmap": null
+      },
+      "부천 상동점": {
+        "naver": 1400,
+        "kakao": 18,
+        "daangn": 19,
+        "tmap": null
+      },
+      "부천 신중동점": {
+        "naver": 1182,
+        "kakao": 9,
+        "daangn": 1,
+        "tmap": null
+      },
+      "인천 검단점": {
+        "naver": 118,
+        "kakao": 1,
+        "daangn": 4,
+        "tmap": null
+      },
+      "인천 계산점": {
+        "naver": 933,
+        "kakao": 5,
+        "daangn": 28,
+        "tmap": null
+      },
+      "인천 공항점": {
+        "naver": 137,
+        "kakao": 6,
+        "daangn": 0,
+        "tmap": null
+      },
+      "인천 논현점": {
+        "naver": 1093,
+        "kakao": 30,
+        "daangn": 15,
+        "tmap": null
+      },
+      "인천 연수점": {
+        "naver": 1231,
+        "kakao": 72,
+        "daangn": 8,
+        "tmap": null
+      }
     }
   },
-  "errors": [
-    "구월 로데오점/kakao: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://place.map.kakao.com/1168620629\", waiting until \"domcontentloaded\"\n",
-    "구월 길병원점/kakao: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://place.map.kakao.com/633298339\", waiting until \"domcontentloaded\"\n",
-    "부천 상동점/kakao: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://place.map.kakao.com/1296224657\nCall log:\n  - navigating to \"https://place.map.kakao.com/1296224657\", waiting until \"domcontentloaded\"\n",
-    "부천 신중동점/kakao: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://place.map.kakao.com/2143803668\nCall log:\n  - navigating to \"https://place.map.kakao.com/2143803668\", waiting until \"domcontentloaded\"\n",
-    "인천 검단점/kakao: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://place.map.kakao.com/935044085\", waiting until \"domcontentloaded\"\n",
-    "인천 계산점/kakao: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://place.map.kakao.com/1174093631\nCall log:\n  - navigating to \"https://place.map.kakao.com/1174093631\", waiting until \"domcontentloaded\"\n",
-    "인천 공항점/kakao: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://place.map.kakao.com/846947831\", waiting until \"domcontentloaded\"\n",
-    "인천 논현점/kakao: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://place.map.kakao.com/630219080\", waiting until \"domcontentloaded\"\n",
-    "인천 연수점/kakao: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://place.map.kakao.com/580096181\nCall log:\n  - navigating to \"https://place.map.kakao.com/580096181\", waiting until \"domcontentloaded\"\n"
-  ]
+  "errors": []
 }
