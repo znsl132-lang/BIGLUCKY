@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 19:40",
+  "updatedAt": "2027-01-01 21:03",
   "branches": {
     "구월 로데오점": {
       "naver": 2548,
@@ -8,7 +8,7 @@
       "tmap": null
     },
     "구월 길병원점": {
-      "naver": 1333,
+      "naver": 1334,
       "kakao": 21,
       "daangn": 12,
       "tmap": null
@@ -9473,7 +9473,7 @@
         "tmap": null
       },
       "구월 길병원점": {
-        "naver": 1333,
+        "naver": 1334,
         "kakao": 21,
         "daangn": 12,
         "tmap": null
